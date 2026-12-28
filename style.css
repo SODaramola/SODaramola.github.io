@@ -36,3 +36,11 @@ pre { overflow-x: auto; padding: 12px 14px; border-radius: 7px; background: var(
 .todo { background: #fff0bd; color: #5c4300; padding: 1px 5px; border-radius: 4px; }
 .site-footer { padding: 20px 0; border-top: 1px solid var(--line); background: var(--soft); color: var(--muted); font-size: .9rem; }
 @media (max-width: 650px) { .hero { grid-template-columns: 1fr; gap: 20px; } .photo { max-width: 180px; } }
+.pubs { padding-left: 1.2rem; }
+.pubs li { margin-bottom: .8rem; overflow-wrap: anywhere; }
+.cv { margin: 0; }
+.cv div { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 4px 20px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.cv dt { color: var(--muted); }
+.cv dd { margin: 0; }
+img.photo { display: block; }
+@media (max-width: 650px) { .cv div { grid-template-columns: 1fr; } }

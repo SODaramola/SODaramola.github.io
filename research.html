@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research | Samuel Daramola</title>
-  <meta name="description" content="Research on compound flooding, extreme water levels and transfer learning.">
+  <meta name="description" content="Research on flood prediction, reservoir operations and coastal change.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,20 +23,29 @@
   </header>
   <main id="main" class="container">
 <h1>Research</h1>
-    <p class="lead">My work uses deep learning to predict floods and extreme water levels.</p>
-    <section id="compound-flooding">
-      <h2>Compound flooding from cyclones</h2>
-      <p>Cyclones can bring wind, rain, river discharge and high coastal water levels together. I developed Cb_FloodDy, a cluster-based temporal-attention framework that combines these inputs with elevation data to predict flood depth.</p>
-      <p><a href="software.html#cb-flooddy">See Cb_FloodDy</a></p>
+    <p class="lead">I study floods and coastal hazards using physics-based models, deep learning and remote sensing.</p>
+    <section id="flood-prediction">
+      <h2>Flood and water level prediction</h2>
+      <p>Cyclones can bring wind, rain, river discharge and high coastal water levels together, causing compound floods. During my Ph.D. at Virginia Tech, I developed hybrid physics-based and deep learning approaches to predict these floods, using transfer learning to apply trained models in new places.</p>
+      <ul>
+        <li><a href="https://doi.org/10.1016/j.envsoft.2025.106499">Predicting cyclone-induced compound flood dynamics</a> (2025), with the <a href="software.html#cb-flooddy">Cb_FloodDy</a> package</li>
+        <li><a href="https://doi.org/10.1029/2024WR039054">Predicting the evolution of extreme water levels</a> (2025), with the <a href="software.html#lstm-sam-tl">LSTM-SAM-TL</a> package</li>
+        <li><a href="https://doi.org/10.1016/j.eswa.2025.130222">Propagating extreme water levels from sparse tide gauges</a> (2025)</li>
+        <li><a href="https://doi.org/10.1017/cft.2026.10037">Transferable flood prediction across coastal-estuarine systems</a> (2026)</li>
+      </ul>
     </section>
-    <section id="water-levels">
-      <h2>Extreme water level prediction</h2>
-      <p>I build sequence models for hourly water levels. They use bidirectional LSTM layers and a custom attention layer that emphasizes the most informative time steps.</p>
+    <section id="reservoirs">
+      <h2>Reservoir operations and hydrology</h2>
+      <p>At Stevens, I work on forecast-informed dynamic reservoir operation for small watersheds, which aims to conserve water supply while reducing downstream flood risk. I also work on river ice routing within the National Water Model.</p>
     </section>
-    <section id="transfer-learning">
-      <h2>Transfer learning across stations</h2>
-      <p>LSTM-SAM-TL is designed to take a model trained at one gauging station and apply it to others.</p>
-      <p><a href="software.html#lstm-sam-tl">See LSTM-SAM-TL</a></p>
+    <section id="coastal-change">
+      <h2>Coastal change</h2>
+      <p>I use satellite imagery, drone surveys and hydrodynamic models to study how coasts evolve. This includes coastline retreat along Nigeria's Mahin mud coast and the elevation of tidal flats and creeks in China. I have also contributed to studies of land subsidence in river deltas and on Java Island.</p>
+      <ul>
+        <li><a href="https://doi.org/10.1007/s11852-022-00894-z">Sea level rise and coastal retreat along the Mahin mud coast</a> (2022)</li>
+        <li><a href="https://doi.org/10.1109/JSTARS.2022.3187148">Tidal flat elevation from remotely sensed moisture</a> (2022)</li>
+        <li><a href="https://doi.org/10.1038/s41586-025-09928-6">Global subsidence of river deltas</a> (2026)</li>
+      </ul>
     </section>
   </main>
   <footer class="site-footer">
