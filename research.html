@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Samuel Daramola</title>
+  <meta name="description" content="Research on compound flooding, extreme water levels and transfer learning.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container site-nav">
+      <a class="site-name" href="index.html">Samuel Daramola</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="software.html">Software</a>
+        <a href="publications.html">Publications</a>
+        <a href="cv.html">CV</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+<h1>Research</h1>
+    <p class="lead">My work uses deep learning to predict floods and extreme water levels.</p>
+    <section id="compound-flooding">
+      <h2>Compound flooding from cyclones</h2>
+      <p>Cyclones can bring wind, rain, river discharge and high coastal water levels together. I developed Cb_FloodDy, a cluster-based temporal-attention framework that combines these inputs with elevation data to predict flood depth.</p>
+      <p><a href="software.html#cb-flooddy">See Cb_FloodDy</a></p>
+    </section>
+    <section id="water-levels">
+      <h2>Extreme water level prediction</h2>
+      <p>I build sequence models for hourly water levels. They use bidirectional LSTM layers and a custom attention layer that emphasizes the most informative time steps.</p>
+    </section>
+    <section id="transfer-learning">
+      <h2>Transfer learning across stations</h2>
+      <p>LSTM-SAM-TL is designed to take a model trained at one gauging station and apply it to others.</p>
+      <p><a href="software.html#lstm-sam-tl">See LSTM-SAM-TL</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">Samuel Daramola &middot; <a href="https://github.com/SODaramola">GitHub</a></div>
+  </footer>
+</body>
+</html>
