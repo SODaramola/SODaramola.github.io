@@ -1,7 +1,7 @@
 /* Change these colors to restyle the whole site. */
 :root { --dark: #12304a; --accent: #1d5a7a; --soft: #f5f7f9; --text: #242c33; --muted: #55616b; --line: #d5dce2; --gold: #b0935a; }
 * { box-sizing: border-box; }
-body { margin: 0; color: var(--text); background: #fff; font: 16px/1.65 system-ui, "Segoe UI", sans-serif; }
+body { margin: 0; color: var(--text); background: #fff; font: 16px/1.7 Georgia, "Times New Roman", serif; }
 .container { width: 100%; max-width: 1080px; margin: 0 auto; padding-inline: 24px; }
 a { color: var(--accent); text-underline-offset: 3px; }
 a:hover { color: var(--dark); }
@@ -46,7 +46,6 @@ img.photo { display: block; }
 @media (max-width: 650px) { .cv div { grid-template-columns: 1fr; } }
 
 /* Classic theme: navy, serif headings, faint nautical-chart contours */
-h1, h2, h3, .site-name { font-family: Georgia, "Times New Roman", serif; }
 main { padding: 0; }
 .content { padding-block: 16px 64px; }
 .site-name { font-size: 1.2rem; }
@@ -61,7 +60,7 @@ nav a { font-weight: 500; }
 .banner .button { border-radius: 2px; background: #fff; border-color: #fff; color: var(--dark); font-weight: 500; }
 .banner .button.light { background: transparent; border-color: #9fb3c3; color: #fff; }
 .banner .button:hover { background: #dfe7ed; color: var(--dark); }
-.photo { border-radius: 2px; background: #1b405f; border: 1px solid #9fb3c3; font-family: Georgia, serif; font-weight: 400; }
+.photo { border-radius: 2px; background: #1b405f; border: 1px solid #9fb3c3; font-weight: 400; }
 .content h2 { font-weight: 400; font-size: 1.55rem; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
 .content h3 { font-size: 1.1rem; }
 .card { background: #fff; border-radius: 2px; }
