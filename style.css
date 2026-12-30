@@ -22,10 +22,6 @@ main { padding-block: 40px 56px; }
 .hero { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 40px; align-items: center; }
 .photo { display: grid; place-items: center; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--dark); color: #fff; font-size: 4rem; font-weight: 700; }
 .lead { font-size: 1.1rem; color: var(--muted); }
-.buttons { display: flex; flex-wrap: wrap; gap: 10px; }
-.button { padding: 9px 16px; border: 1px solid var(--dark); border-radius: 7px; background: var(--dark); color: #fff; font-weight: 600; text-decoration: none; }
-.button:hover { background: var(--accent); color: #fff; }
-.button.light { background: var(--soft); border-color: var(--line); color: var(--dark); }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
 .card { padding: 20px; border: 1px solid var(--line); border-radius: 10px; background: var(--soft); }
 .card h2 { margin-top: 0; }
@@ -53,13 +49,10 @@ nav a { font-weight: 500; }
 .banner { padding: 44px 0; color: #fff; border-bottom: 3px solid var(--gold); background: #12304a url(images/contours.svg) center / cover; }
 .banner h1 { color: #fff; font-weight: 400; font-size: 2.3rem; margin: 0; }
 .banner .lead { color: #d3dee7; margin: .6rem 0 0; }
-.banner a:not(.button) { color: #fff; }
+.banner a { color: #fff; }
 .banner a:focus-visible { outline-color: #f0d79f; }
 .banner.home { padding: 56px 0 48px; }
 .banner.home .lead { margin-bottom: 1rem; }
-.banner .button { border-radius: 2px; background: #fff; border-color: #fff; color: var(--dark); font-weight: 500; }
-.banner .button.light { background: transparent; border-color: #9fb3c3; color: #fff; }
-.banner .button:hover { background: #dfe7ed; color: var(--dark); }
 .photo { border-radius: 2px; background: #1b405f; border: 1px solid #9fb3c3; font-weight: 400; }
 .content h2 { font-weight: 400; font-size: 1.55rem; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
 .content h3 { font-size: 1.1rem; }
@@ -74,4 +67,4 @@ pre { border-radius: 2px; background: var(--soft); color: var(--text); border: 1
 section[id], article[id] { scroll-margin-top: 16px; }
 .site-footer { background: #12304a; border: 0; color: #d3dee7; }
 .site-footer a { color: #fff; }
-@media print { .banner { background: none; color: #000; padding: 0; } .banner h1, .banner .lead, .banner a:not(.button) { color: #000; } }
+@media print { .banner { background: none; color: #000; padding: 0; } .banner h1, .banner .lead, .banner a { color: #000; } }
