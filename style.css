@@ -41,17 +41,17 @@ pre { overflow-x: auto; padding: 12px 14px; border-radius: 7px; background: var(
 img.photo { display: block; }
 @media (max-width: 650px) { .cv div { grid-template-columns: 1fr; } }
 
-/* Classic theme: navy, serif headings, faint nautical-chart contours */
+/* Classic theme: navy, serif headings, quiet wave shapes in the banner */
 main { padding: 0; }
 .content { padding-block: 16px 64px; }
 .site-name { font-size: 1.2rem; }
 nav a { font-weight: 500; }
-.banner { padding: 44px 0; color: #fff; border-bottom: 3px solid var(--gold); background: #12304a url(images/contours.svg) center / cover; }
+.banner { padding: 44px 0 72px; color: #fff; border-bottom: 3px solid var(--gold); background: #12304a url(images/waves.svg) bottom / 100% 70px no-repeat; }
 .banner h1 { color: #fff; font-weight: 400; font-size: 2.3rem; margin: 0; }
 .banner .lead { color: #d3dee7; margin: .6rem 0 0; }
 .banner a { color: #fff; }
 .banner a:focus-visible { outline-color: #f0d79f; }
-.banner.home { padding: 56px 0 48px; }
+.banner.home { padding: 56px 0 96px; background-size: 100% 110px; }
 .banner.home .lead { margin-bottom: 1rem; }
 .photo { border-radius: 2px; background: #1b405f; border: 1px solid #9fb3c3; font-weight: 400; }
 .content h2 { font-weight: 400; font-size: 1.55rem; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
