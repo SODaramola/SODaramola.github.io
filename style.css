@@ -72,4 +72,3 @@ section[id], article[id] { scroll-margin-top: 16px; }
 .figure img { display: block; width: 100%; height: auto; }
 .figure figcaption { margin-top: 8px; color: var(--muted); font-size: .9rem; line-height: 1.5; }
 .figure.narrow { max-width: 480px; }
-.figure.small { max-width: 388px; }
