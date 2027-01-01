@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#242c33" text-anchor="middle">
+  <title>From forecast to reservoir release</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1d5a7a"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b0935a"/></marker>
+  </defs>
+  <rect width="760" height="430" fill="#fff"/>
+
+  <!-- Update loop -->
+  <path d="M635 52V22H125V48" fill="none" stroke="#b0935a" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#g)"/>
+  <rect x="256" y="8" width="248" height="28" fill="#fff"/>
+  <text x="380" y="27" font-style="italic" fill="#55616b">Updated as new forecasts arrive</text>
+
+  <!-- Steps -->
+  <g fill="#12304a"><rect x="20" y="52" width="210" height="80" rx="3"/><rect x="275" y="52" width="210" height="80" rx="3"/><rect x="530" y="52" width="210" height="80" rx="3"/></g>
+  <g fill="#fff" font-size="18" font-weight="700"><text x="125" y="84">Weather forecasts</text><text x="380" y="84">Reservoir inflow</text><text x="635" y="84">Release decision</text></g>
+  <g fill="#d3dee7"><text x="125" y="111">Mid-range to short-range</text><text x="380" y="111">Range of likely flows</text><text x="635" y="111">How much, and when</text></g>
+  <g stroke="#1d5a7a" stroke-width="2.5" fill="none"><path d="M233 92H271" marker-end="url(#a)"/><path d="M488 92H526" marker-end="url(#a)"/><path d="M635 134V190H468V238" marker-end="url(#a)"/></g>
+
+  <!-- Storm -->
+  <g fill="#9fb3c3"><circle cx="62" cy="182" r="16"/><circle cx="86" cy="172" r="21"/><circle cx="111" cy="182" r="16"/><rect x="62" y="180" width="49" height="18"/></g>
+  <g stroke="#1d5a7a" stroke-width="2" stroke-linecap="round"><path d="M64 204l-4 10M80 204l-4 10M96 204l-4 10M112 204l-4 10"/></g>
+
+  <!-- Land, water and dam -->
+  <path d="M123 265H455V299H162L150 290Z" fill="#d3e2ec"/>
+  <path d="M162 299H455V375H300L230 350Z" fill="#1d5a7a"/>
+  <path d="M510 357H625V380H510Z" fill="#1d5a7a"/>
+  <path d="M20 222L90 235L150 290L230 350L300 375H610L640 335H740V418H20Z" fill="#e7decb"/>
+  <path d="M123 265H455" stroke="#1d5a7a" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M455 245H481L518 376H455Z" fill="#55616b"/>
+  <path d="M522 347H592" stroke="#1d5a7a" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <!-- Homes -->
+  <g fill="#12304a"><path d="M652 335V315L667 302L682 315V335Z"/><path d="M696 335V315L711 302L726 315V335Z"/></g>
+  <g fill="#fff"><rect x="663" y="320" width="8" height="15"/><rect x="707" y="320" width="8" height="15"/></g>
+
+  <!-- Labels -->
+  <text x="310" y="288">Room made for the storm</text>
+  <text x="345" y="343" fill="#fff">Water kept for supply</text>
+  <text x="556" y="334">Release</text>
+  <text x="686" y="268">Less flooding</text><text x="686" y="288">downstream</text>
+</svg>
